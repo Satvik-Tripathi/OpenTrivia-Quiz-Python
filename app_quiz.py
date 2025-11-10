@@ -21,7 +21,6 @@ api_url = "https://opentdb.com/api.php?amount=10&category=9&difficulty=medium&ty
 print("Contacting OpenTrivia Database...")
 print("Loading questions...\n")
 
-# A 1st-sem student might use a very broad 'try...except'
 # just to make sure the program doesn't crash if the internet is off.
 try:
     response = requests.get(api_url)
@@ -105,4 +104,5 @@ for question_data in question_list:
 print("\n" + "="*40)
 print(f"🎉 Game Over! 🎉")
 print(f"Your final score is: {score} out of 10")
+
 print("="*40)
